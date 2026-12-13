@@ -1,30 +1,28 @@
-Full-Stack-Web-Development
+Full-Stack Web Development
 
-A collection of JavaScript programs, coding exercises, and mini projects created while learning and practicing core JavaScript concepts and problem-solving techniques.
+A collection of HTML, CSS, and JavaScript practice files created while learning full-stack web development concepts and responsive design.
 
-📋 Table of Contents
+Topics Covered
 
-Overview
-Project Structure
-Technologies Used
+HTML structure and semantic elements
+CSS floats and layouts
+CSS Flexbox
+Responsive design with media queries
+JavaScript control flow
+FizzBuzz problem-solving
+Project Files
+
+File	Description
+Designer.html	Creative agency website layout
+Designer.css	Styling and responsive layout for the agency page
+CSSFloat.html	Float and clear layout exercise
+CSSmedia.html	Responsive background colors using media queries
+FlexDirection.html	Flexbox direction and child styling exercise
+FizzBuzz.js	JavaScript implementation of the FizzBuzz challenge
 Getting Started
-Learning Focus
-How to Use
-Resources
-🎯 Overview
 
-This repository contains a variety of JavaScript-based learning materials and projects focused on building practical web development skills. It includes:
+Prerequisites
 
-JavaScript exercises and practice problems
-Mini projects using HTML, CSS, and JavaScript
-Problem-solving and algorithm challenges
-Hands-on learning of front-end fundamentals
-📁 Project Structure
-
-Full-Stack-Web-Development/
-├── projects/          # Mini projects
-├── exercises/         # JavaScript exercises
-├── challenges/        # Coding challenges
-├── assets/            # Images, styles, or shared files
-├── README.md
-└── .gitignore
+A modern web browser
+A code editor such as Visual Studio Code
+Optional: the VS Code Live Server extension
